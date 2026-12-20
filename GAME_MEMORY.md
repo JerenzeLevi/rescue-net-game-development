@@ -17,9 +17,8 @@ Session: split single-file index.html into index.html + style.css + script.js, a
 | `style.css` | All CSS (was previously the inline `<style>` block) |
 | `script.js` | All JS (was previously the inline `<script>` block, incl. the `RescueGame` class) |
 | `README.md` | Project overview for course/thesis submission |
-| `angela.png` | Person sprite 1 (default) |
-| `angela2.png` – `angela5.png` | Person sprites 2–5 (drop files here; randomly assigned per spawn) |
-| `resan.png` | Present, used in `PERSON_IMGS` pool |
+| `npc1.png` | Person sprite 1 (default) |
+| `npc2.png` – `npc10.png` | Person sprites 2–10 (randomly assigned per spawn) |
 | `CLAUDE.md` | Claude Code instructions |
 | `GAME_MEMORY.md` | This file |
 
@@ -170,17 +169,17 @@ Spawned via `spawnPowerup(lane)` from normal spawn loop (~1.8% chance) OR `sched
 ## Known Issues / Watch Points
 - `buildStations()` must be called AFTER `renderControls()` so controls panel height is measured correctly for `laneToY()`
 - `nRects` in `moveObjects()` is computed once per frame; retraction mid-frame won't update it until next frame (acceptable behavior)
-- Person images `angela2.png`–`angela5.png` must be manually placed in the folder by the user
+- Person images are `npc1.png`–`npc10.png`
 - `style.css` loads Google Fonts (Baloo 2, Quicksand) via `@import` — requires internet access; falls back to system fonts otherwise
 
 ---
 
 ## Assets Expected
 ```
-angela.png    ← person 1
-angela2.png   ← person 2 (user adds)
-angela3.png   ← person 3 (user adds)
-angela4.png   ← person 4 (user adds)
-angela5.png   ← person 5 (user adds)
+npc1.png      ← person 1
+npc2.png      ← person 2
+npc3.png      ← person 3
+npc4.png      ← person 4
+npc5.png      ← person 5
 ```
 Debris has no image — pure CSS styling.

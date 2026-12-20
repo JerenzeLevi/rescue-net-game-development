@@ -27,7 +27,7 @@ const TIERS=[
 ];
 
 // Person image pool
-const PERSON_IMGS=['angela.png','resan.png','cutieCrush.png','eprelpel.png','dawangboy.png', 'hitler', 'loverboynicutiecrush.png', 'brentkawaii.png', 'hackir.png', 'mmkdawang.png'];
+const PERSON_IMGS=Array.from({length:10},(_,i)=>`npc${i+1}.png`);
 
 // ─── GAME ─────────────────────────────────────────────────────────────────────
 class RescueGame{
